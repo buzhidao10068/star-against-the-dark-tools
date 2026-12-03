@@ -2,6 +2,8 @@
 
 单机网页游戏《孤星破暗》的 Tampermonkey 对局辅助脚本，版本：**1.0.0**。脚本提供对局中的无敌、回满生命、触发升级、新星充能、增加星尘，以及按类型和 ID 直接授予或升级内容。
 
+游戏网址：[https://antgames.ai/zh/play/star-against-the-dark](https://antgames.ai/zh/play/star-against-the-dark)
+
 ## 安装
 
 从 [v1.0.0 发布页](https://github.com/buzhidao10068/star-against-the-dark-tools/releases/tag/v1.0.0) 下载 `star-against-the-dark-modifier.user.js`，用 Tampermonkey 安装。
