@@ -4,7 +4,7 @@
 
 ## 功能
 
-安装 `孤星破暗-单机修改器.user.js` 后，游戏页面右上角会出现可拖动面板：
+安装 `star-against-the-dark-modifier.user.js` 后，游戏页面右上角会出现可拖动面板：
 
 - 查看、设置星尘，或增加 999999 星尘。
 - 解锁全部恒星，或解锁脚本内登记的全部游戏内容。
@@ -16,12 +16,16 @@
 
 ## 安装
 
+可从 [v1.0.0 发布页](https://github.com/buzhidao10068/star-against-the-dark-tools/releases/tag/v1.0.0) 下载 `star-against-the-dark-modifier.user.js`。
+
 1. 在浏览器扩展商店安装 Tampermonkey。
 2. 打开 Tampermonkey 的“添加新脚本”。
 3. 将 `.user.js` 文件内容复制进去并保存。
 4. 打开游戏页面。脚本只会在检测到游戏存档时显示面板。可在 Tampermonkey 中将页面匹配规则限制为游戏域名。
 
 ## 文件
+
+- `star-against-the-dark-modifier.user.js`：推荐安装的修改器脚本，与中文文件名版本内容相同，二选一安装。
 
 - `示例存档-999999星尘.json`：999999 星尘、全恒星可选且游玩记录为空。
 - `示例存档-0星尘.json`：0 星尘、全恒星可选且游玩记录为空。
