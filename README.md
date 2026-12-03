@@ -4,7 +4,7 @@
 
 ## 安装
 
-从 [v1.0.0 发布页](https://github.com/buzhidao10068/star-against-the-dark-tools/releases/tag/v1.0.0) 下载 `star-against-the-dark-modifier.user.js`，用 Tampermonkey 安装。也可以打开此仓库中的中文文件 `孤星破暗-单机修改器.user.js`，两份脚本内容相同，任选其一安装。
+从 [v1.0.0 发布页](https://github.com/buzhidao10068/star-against-the-dark-tools/releases/tag/v1.0.0) 下载 `star-against-the-dark-modifier.user.js`，用 Tampermonkey 安装。
 
 脚本仅匹配 `https://antgames.ai/games/star-against-the-dark/dist/*`。首次加载时会为游戏地址加入 `dev=1` 和 `admock=1` 参数并重载，以启用页面内游戏接口。进入一局后，右上角会显示可拖动、可收起的修改器面板。
 
